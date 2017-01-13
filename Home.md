@@ -1,3 +1,5 @@
+![Face++ logo](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/logo.png)
+
 * [授权管理 iOS SDK 简介](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E7%AE%80%E4%BB%8B)
 * [Release List](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/releases)
 * [开始使用](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
