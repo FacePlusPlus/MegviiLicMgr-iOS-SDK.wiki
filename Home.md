@@ -16,4 +16,4 @@ Wiki [English]
 * [Release List](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/releases)
 * [Get Started](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-Get-Started)
     * [Integrate into Your Project](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-Integrate-into-Your-Project)
-* [LicMgr iOS API](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-LicMgr-Android-API)
+* [LicMgr iOS API](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-LicMgr-iOS-API)
