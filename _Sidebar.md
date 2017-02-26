@@ -1,5 +1,17 @@
+中文版Wiki
+---
+
 * [授权管理 iOS SDK 简介](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E7%AE%80%E4%BB%8B)
 * [Release List](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/releases)
 * [开始使用](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
     * [集成到你的项目中](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E9%9B%86%E6%88%90%E5%88%B0%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%AD)
 * [授权管理 iOS API](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E6%8E%88%E6%9D%83%E7%AE%A1%E7%90%86-iOS-API)
+
+Wiki [English]
+---
+
+* [Overview](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-Overview)
+* [Release List](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/releases)
+* [Get Started](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-Get-Started)
+    * [Integrate into Your Project](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-Integrate-into-Your-Project)
+* [LicMgr iOS API](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-LicMgr-iOS-API)
