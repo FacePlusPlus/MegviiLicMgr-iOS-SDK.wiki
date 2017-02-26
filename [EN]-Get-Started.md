@@ -31,5 +31,5 @@ You have compiled SDK, now you can export SDK in order to integrate it into your
 5. Next Step
 ---
 
-* After compiling a static library, you need to [integrate this SDK into your project](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E9%9B%86%E6%88%90%E5%88%B0%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%AD); 
-* You can learn more about how to use [LicMgr iOS API](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E6%8E%88%E6%9D%83%E7%AE%A1%E7%90%86-iOS-API).
+* After compiling a static library, you need to [integrate this SDK into your project](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-Integrate-into-Your-Project); 
+* You can learn more about how to use [LicMgr iOS API](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-LicMgr-iOS-API).
